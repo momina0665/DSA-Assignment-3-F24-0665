@@ -47,7 +47,7 @@ void displayBanner()  // ASSIGNMENT BANNER
     strftime(clockTime, sizeof(clockTime),
              "%I:%M:%S %p", localTime);
     cout << "Subject  :   Data Structure And Algorithms\n";
-    cout << "Assignment:  03\n";
+    cout << "ASSIGNMENT 3\n";
     cout << "Student Name : Momina Bibi\n";
     cout << "Roll Number  : F24-0665\n";
     cout << "Date         : " << date << endl;
